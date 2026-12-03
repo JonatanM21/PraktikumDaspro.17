@@ -7,11 +7,14 @@ public class SIAKAD17 {
 
         for (int i = 0; i < nilai.length; i++) {
             System.out.println("Input nilai mahasisa ke -" + (i + 1));
+            double totalPerSiswa =0;
 
             for (int j = 0; j < nilai[i].length; j++) {
                 System.out.println("Nilai mata kuliah" +(j + 1) + ": ");
                 nilai[i][j]= JONATAN.nextInt();
+                totalPerSiswa += nilai[i][j]; 
             }
+             System.out.println("Nilai rata-rata: " + totalPerSiswa / nilai[i].length);
         }
     }
     
