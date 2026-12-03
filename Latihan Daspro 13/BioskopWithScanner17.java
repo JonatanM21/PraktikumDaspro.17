@@ -41,7 +41,7 @@ public class BioskopWithScanner17 {
 
                     for (int i = 0; i < penonton.length; i++) {
                         for (int j = 0; j < penonton[i].length; j++) {
-                            System.out.print(penonton[i][j] + "\t");
+                            System.out.print("***" + " ");
                         }
                         System.out.println();
                     }
