@@ -26,7 +26,10 @@ public class BioskopWithScanner17 {
                      kolom = Jonatan.nextInt();
                     Jonatan.nextLine();
 
-                    penonton[baris - 1][kolom -1] = nama;
+                    if (baris < 1 || baris > 4 ||kolom < 1 || kolom > 2) {
+                        System.out.println("Baris atau kolom tidak tersedia");
+                    } else {penonton[baris - 1][kolom -1] = nama;
+                    }
                     break;
 
                  case 2:
