@@ -3,7 +3,14 @@ import java.util.Scanner;
 public class SIAKAD17 {
     public static void main(String[] args) {
         Scanner JONATAN = new Scanner(System.in);
-        int [][] nilai = new int [4][3];
+
+        System.out.print("Masukkan jumlah mahasiswa: ");
+        int jumlahMahasiswa = JONATAN.nextInt();
+
+        System.out.print("Masukkan jumlah mata kuliah: ");
+        int jumlahMatkul = JONATAN.nextInt();
+
+        int [][] nilai = new int [jumlahMahasiswa][jumlahMatkul];
 
         for (int i = 0; i < nilai.length; i++) {
             System.out.println("Input nilai mahasisa ke -" + (i + 1));
