@@ -28,8 +28,12 @@ public class BioskopWithScanner17 {
 
                     if (baris < 1 || baris > 4 ||kolom < 1 || kolom > 2) {
                         System.out.println("Baris atau kolom tidak tersedia");
-                    } else {penonton[baris - 1][kolom -1] = nama;
-                    }
+                    }else if (penonton[baris - 1][kolom - 1] != null) {
+                            System.out.println("kursi sudah terisi");
+                        } else {
+                            penonton[baris - 1][kolom -1] = nama;
+                        }
+
                     break;
 
                  case 2:
