@@ -1,5 +1,5 @@
 public class Kafe17 {
-    public static void Menu() {
+    public void Menu() {
 
         System.out.println("===== MENU RESTO KAFE =====");
         System.out.println("1. Kopi Hitam - rp 15.000");
