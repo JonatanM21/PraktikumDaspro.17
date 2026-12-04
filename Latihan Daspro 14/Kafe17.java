@@ -1,10 +1,10 @@
 public class Kafe17 {
-    public static void main(String[] args) {
-        Menu();
-    }
+    public static  void Menu(String namaPelanggan, boolean isMember) {
+        System.out.println("Selamat datang, " + namaPelanggan + "!");
 
-      public static  void Menu() {
-
+        if (isMember) {
+            System.out.println("Anda dalah member, dapat diskon 10% untuk setip pembelian! ");
+        }
         System.out.println("===== MENU RESTO KAFE =====");
         System.out.println("1. Kopi Hitam - rp 15.000");
         System.out.println("2. Cappuccino - rp 20.000");
@@ -14,6 +14,9 @@ public class Kafe17 {
         System.out.println("6. Mie Goreng - rp 18.000");
         System.out.println("=============================");
         System.out.println("Silahkan pilih menu yang anda inginkan.");
+    }
+    public static void main(String[] args) {
+        Menu("budi", false);
     }
 }
 
