@@ -2,11 +2,10 @@ import java.util.Scanner;
 
 public class Kafe17 {
 
-    public static int hitungTotalHarga17(int pilihanMenu, int banyakItem) {
+    public static int hitungTotalHarga17(int pilihanMenu,int banyakItem) {
         int [] hargaItems = {15000, 20000 , 22000 , 12000 , 10000 , 18000};
 
         int hargaTotal = hargaItems[pilihanMenu -1 ] * banyakItem;
-        return hargaTotal;
     }
     public static  void Menu(String namaPelanggan, boolean isMember) {
         System.out.println("Selamat datang, " + namaPelanggan + "!");
