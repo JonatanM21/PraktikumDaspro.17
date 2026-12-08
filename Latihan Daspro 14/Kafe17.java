@@ -1,14 +1,18 @@
 import java.util.Scanner;
 
 public class Kafe17 {
-    public static  void Menu(String namaPelanggan,boolean isMember,int Jam) {
+
+    public static int hitungTotalHarga17(int pilihanMenu, int banyakItem) {
+        int [] hargaItems = {15000, 20000 , 22000 , 12000 , 10000 , 18000};
+
+        int hargaTotal = hargaItems[pilihanMenu -1 ] * banyakItem;
+        return hargaTotal;
+    }
+    public static  void Menu(String namaPelanggan, boolean isMember) {
         System.out.println("Selamat datang, " + namaPelanggan + "!");
 
         if (isMember) {
-            System.out.println("Anda Adalah member, dapat diskon 10% untuk setip pembelian! ");
-        }
-        if (Jam >= 14 && Jam <= 16) {
-            System.out.println("Happy Hour! Diskon 20% untuk semua minuman");
+            System.out.println("Anda dalah member, dapat diskon 10% untuk setip pembelian! ");
         }
         System.out.println("===== MENU RESTO KAFE =====");
         System.out.println("1. Kopi Hitam - rp 15.000");
@@ -22,17 +26,15 @@ public class Kafe17 {
     }
     public static void main(String[] args) {
         Scanner JONATAN = new Scanner(System.in);
+        Menu("Andi",true);
 
-        System.out.print("Input Nama Pelanggan :");
-        String nama = JONATAN.nextLine();
-        System.out.print("Status member (y/n) :");
-        char pilihan = JONATAN.next().charAt(0);
-        System.out.print("Input Jam Kunjung :");
-        int Jam = JONATAN.nextInt();
+        System.out.print("\nMasukkan nomor menu yang ingin adan pesan: ");
+        int pilihanMenu = JONATAN.nextInt();
+        System.out.print("Masukkan jumlah item yang ingin di pesan: ");
+        int banyakItem = JONATAN.nextInt();
 
-        boolean member = pilihan == 'y' || pilihan =='Y';
+        int totalBayar = hitungTotalHarga17(pilihanMenu, banyakItem);
 
-        Menu(nama , member , Jam);
+        System.out.println("Total harga untuk pesanan Anda: Rp" + totalBayar);
     }
 }
-
