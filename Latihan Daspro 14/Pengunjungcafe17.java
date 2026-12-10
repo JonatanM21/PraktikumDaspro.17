@@ -1,13 +1,16 @@
 public class Pengunjungcafe17 {
 
-    static void daftarPengunjung (String... namaPengunjung, int... nomorMeja){
-        System.out.println("Nomor Meja: " + nomorMeja);
+    static int hitungTotalBelanja(int... harga) {
+        int total = 0;
 
-        for (String nama:namaPengunjung){
-            System.out.println("- " + nama);
+        for (int nilai : harga) {
+            total += nilai;
         }
+        return total;
     }
     public static void main(String[] args) {
-        daftarPengunjung( "Ali","Budi", "Citra",5);
+         System.out.println("1 argumen: " + hitungTotalBelanja(10000));
+        System.out.println("3 argumen: " + hitungTotalBelanja(10000, 15000, 20000));
+        System.out.println("5 argumen: " + hitungTotalBelanja(10000, 15000, 20000, 5000, 10000));
     }
 }
